@@ -1,0 +1,33 @@
+# Secrets & config locale
+.env
+.env.*
+!.env.example
+appsettings.*.local.json
+*.pfx
+*.pem
+
+# Node / Next.js / NestJS
+node_modules/
+.next/
+dist/
+build/
+coverage/
+*.log
+npm-debug.log*
+
+# .NET
+bin/
+obj/
+*.user
+
+# Python
+__pycache__/
+.venv/
+*.pyc
+
+# IDE / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
